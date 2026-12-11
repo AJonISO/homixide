@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizMania</title>
+  <meta name="description" content="QuizMania: upload your lecture materials, practise with examinations, keep notes and track your progress.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" hidden>Menu</button>
+    <a href="#/" class="logo">Quiz<span>Mania</span></a>
+    <nav class="public-nav" id="publicNav" aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/practice">Practice</a>
+      <a href="#/tutor">Become a Tutor</a>
+    </nav>
+    <form class="header-search" id="headerSearch" role="search" hidden>
+      <label class="sr-only" for="headerSearchInput">Search</label>
+      <input type="search" id="headerSearchInput" placeholder="Search courses, notes, materials and questions">
+    </form>
+    <div class="header-actions" id="headerActions"></div>
+  </header>
+
+  <div class="layout" id="layout">
+    <aside class="sidebar" id="sidebar" hidden>
+      <nav aria-label="Application">
+        <a href="#/dashboard">Dashboard</a>
+        <div class="nav-group">Study</div>
+        <a href="#/courses">Courses</a>
+        <a href="#/exams">Examinations</a>
+        <a href="#/practice">Practice banks</a>
+        <a href="#/notebooks">Notebooks</a>
+        <div class="nav-group">AI tools</div>
+        <a href="#/assistant">Study assistant</a>
+        <a href="#/resources">Learning resources</a>
+        <div class="nav-group">Progress</div>
+        <a href="#/analytics">Analytics</a>
+        <a href="#/leaderboard">Leaderboard</a>
+        <a href="#/friends">Friends &amp; challenges</a>
+        <div class="nav-group">Account</div>
+        <a href="#/profile">Profile &amp; settings</a>
+        <a href="#/tutor">Become a Tutor</a>
+        <a href="#/admin" id="adminLink" hidden>Administration</a>
+      </nav>
+    </aside>
+    <main class="main" id="main" tabindex="-1">
+      <div class="loading">Loading…</div>
+    </main>
+  </div>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <noscript><p class="center">QuizMania needs JavaScript to run.</p></noscript>
+</body>
+</html>
